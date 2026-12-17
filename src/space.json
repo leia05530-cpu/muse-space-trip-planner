@@ -1,0 +1,8 @@
+{
+  "description": "旅行规划空间：逐日行程、航班酒店预订汇总、预算、打包清单、想去清单。",
+  "entry": "client/dist/index.html",
+  "name": "旅行行程管家",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lv-xing-xing-cheng-guan-jia"
+}

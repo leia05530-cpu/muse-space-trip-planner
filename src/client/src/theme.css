@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+@theme{--text-xs:12px;--text-xs--line-height:16px;--text-sm:14px;--text-sm--line-height:20px;--text-base:16px;--text-base--line-height:24px;--text-lg:18px;--text-lg--line-height:28px;--text-xl:20px;--text-xl--line-height:28px;--text-2xl:24px;--text-2xl--line-height:32px;--text-3xl:30px;--text-3xl--line-height:36px;--text-4xl:36px;--text-4xl--line-height:40px;--text-5xl:48px;--text-5xl--line-height:52px;}
+:root{color-scheme:light dark;--bg:#eef5f8;--surface:#fbfdff;--text:#12304a;--dim:#5d7688;--border:#cfe0e9;--accent:#ff6b4a;--on-accent:#fff;--navy:#12304a;--teal:#0e9f8a;--radius:14px;--space-surface:var(--surface);--space-surface-alt:var(--surface);--space-muted:var(--dim);--space-border:var(--border);--space-accent:var(--accent);}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1a28;--surface:#122a3f;--text:#eaf4f9;--dim:#9db8c8;--border:#27465f;--accent:#ff7d5f;--on-accent:#20100a;--navy:#0d2438;--teal:#2fd0b4;}}
+@layer base{button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem;}body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;}}
+.serif{font-family:"Noto Serif SC",serif;}
+.ticket{background:linear-gradient(135deg,#12304a,#175a7a);color:#fff;}
+.dash{border-top:2px dashed rgba(255,255,255,.45);}
+input,select,textarea{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:.55rem .7rem;width:100%;}
+label{font-size:13px;color:var(--dim);display:block;margin-bottom:4px;}

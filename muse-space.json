@@ -1,0 +1,26 @@
+{
+  "author": {
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "x": "",
+      "xiaohongshu": ""
+    },
+    "name": "leia05530-cpu"
+  },
+  "category": "生活",
+  "cover": "screenshots/01.png",
+  "name": "旅行行程管家",
+  "requiredApps": [],
+  "spec": "1",
+  "summary": "多趟旅行倒计时、逐日行程、预订汇总与预算打包一站管好",
+  "tags": [
+    "旅行",
+    "行程规划",
+    "预算",
+    "打包清单",
+    "倒计时"
+  ],
+  "version": "1.0.0"
+}
